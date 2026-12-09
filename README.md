@@ -60,9 +60,7 @@ allprojects {
 然后在应用模块的 `build.gradle` 中添加：
 
 ```groovy
-dependencies {
-    implementation 'com.github.yaobin-kid:a2ui-android:v0.9.7'
-}
+ 
 ```
 
 Gson 已声明为 `api` 依赖，会随 AAR 的 Maven 元数据自动引入。JitPack 根据 GitHub 仓库和版本标签构建 AAR，不需要手动上传 AAR 文件。
@@ -73,7 +71,7 @@ Gson 已声明为 `api` 依赖，会随 AAR 的 Maven 元数据自动引入。Ji
 
 ```groovy
 dependencies {
-    implementation files('libs/a2ui-release.aar')
+    
     implementation 'com.google.code.gson:gson:2.10.1'
 }
 ```
